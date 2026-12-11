@@ -1,0 +1,1 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android"><item android:state_enabled="false" android:drawable="@drawable/hs_disabled"/><item><ripple android:color="#33FFFFFF"><item android:drawable="@drawable/hs_secondary_base"/></ripple></item></selector>

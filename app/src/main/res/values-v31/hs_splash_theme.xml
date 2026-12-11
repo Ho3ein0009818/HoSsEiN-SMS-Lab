@@ -1,0 +1,1 @@
+<resources><style name="Theme.HsPreview.Starting" parent="Theme.HsPreview"><item name="android:windowSplashScreenBackground">@color/hs_background</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/hs_launcher_foreground</item></style></resources>

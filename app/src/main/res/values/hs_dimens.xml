@@ -1,0 +1,12 @@
+<resources>
+  <dimen name="hs_gutter">20dp</dimen>
+  <dimen name="hs_gap">16dp</dimen>
+  <dimen name="hs_small_gap">8dp</dimen>
+  <dimen name="hs_card_radius">20dp</dimen>
+  <dimen name="hs_button_radius">14dp</dimen>
+  <dimen name="hs_touch">48dp</dimen>
+  <dimen name="hs_button_height">56dp</dimen>
+  <dimen name="hs_title">28sp</dimen>
+  <dimen name="hs_body">16sp</dimen>
+  <dimen name="hs_caption">13sp</dimen>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+  <string name="hs_app_name">HoSsEiN SMS</string>
+  <string name="hs_credit">Developed by @HOS3IN</string>
+  <string name="hs_eyebrow">CRIMSON OBSIDIAN</string>
+  <string name="hs_title">Design workspace</string>
+  <string name="hs_subtitle">A refined visual system for Android.</string>
+  <string name="hs_preview">DESIGN PREVIEW · OFFLINE</string>
+  <string name="hs_components">Component library</string>
+  <string name="hs_components_sub">Typography, surfaces and interaction states</string>
+  <string name="hs_about">About the designer</string>
+  <string name="hs_about_sub">Brand identity and developer details</string>
+  <string name="hs_primary">View design details</string>
+  <string name="hs_secondary">Back to overview</string>
+  <string name="hs_sample_label">Sample note</string>
+  <string name="hs_sample_hint">Write a local note</string>
+  <string name="hs_empty">No preview items yet</string>
+  <string name="hs_empty_sub">This screen demonstrates a neutral empty state.</string>
+  <string name="hs_developer">HoSsEiN</string>
+  <string name="hs_telegram">@HOS3IN</string>
+  <string name="hs_detail_title">Design details</string>
+  <string name="hs_about_title">About</string>
+  <string name="hs_sample_status">Visual sample only</string>
+  <string name="hs_splash_sub">PRECISION / PERFORMANCE / IDENTITY</string>
+  <string name="hs_back">Back</string>
+  <string name="hs_navigation">Overview / Components / About</string>
+</resources>

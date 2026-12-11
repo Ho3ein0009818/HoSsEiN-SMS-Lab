@@ -1,0 +1,15 @@
+<resources>
+  <color name="hs_background">#080A0F</color>
+  <color name="hs_primary">#FF244C</color>
+  <color name="hs_surface">#171A23</color>
+  <color name="hs_text">#FFFFFF</color>
+  <color name="hs_muted">#A0A4AE</color>
+  <color name="hs_border">#252833</color>
+  <color name="hs_elevated">#1D202B</color>
+  <color name="hs_pressed">#D91E40</color>
+  <color name="hs_disabled">#20232C</color>
+  <color name="hs_success">#35D99A</color>
+  <color name="hs_warning">#FFB547</color>
+  <color name="hs_error">#FF526B</color>
+  <color name="hs_on_primary">#080A0F</color>
+</resources>
